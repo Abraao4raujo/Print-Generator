@@ -1,0 +1,4 @@
+# gerados por: go run ./build (publique em Releases)
+/dist/
+/imprime
+/imprime.exe
